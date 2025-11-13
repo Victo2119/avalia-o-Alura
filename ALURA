@@ -1,0 +1,74 @@
+
+(CÓDIGO EM HTML)
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Blog do Víctor Gabriel</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Bem-vindo ao Blog do Víctor Gabriel</h1>
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre mim</a></li>
+          <li><a href="#gostos">Meus gostos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <div class="sobre" id="sobre">
+        <section>
+          <h2>Sobre mim</h2>
+          <img src="images/victor-gabriel.jpg" alt="Foto de Víctor Gabriel" width="200">
+          <p>Olá! Meu nome é <span>Víctor Gabriel</span>. Sou apaixonado por leitura, música e tudo que envolve criatividade.</p>
+        </section>
+      </div>
+
+      <div class="gostos" id="gostos">
+        <section>
+          <h2>Meus gostos</h2>
+          <ul>
+            <li>📚 Ler livros de ficção e filosofia</li>
+            <li>🎧 Escutar música (rock, MPB, lo-fi)</li>
+            <li>📝 Escrever pensamentos e reflexões</li>
+          </ul>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <p>© 2025 Víctor Gabriel</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+(EM CSS)
+
+/* style.css */
+
+.destaque {
+  font-weight: bold;
+  color: #8B6E4B;            /* Bege escuro para o texto */
+  background-color: #F5F5DC; /* Bege claro (beige) para o fundo */
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-style: italic;
+  box-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+
+
